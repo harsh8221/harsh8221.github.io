@@ -1,0 +1,39 @@
+name: Halcyon support request
+description: Report a bug, ask a question or suggest an idea for Halcyon.
+title: "[Halcyon] "
+labels: ["halcyon"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This request is public.** Please don't include health data, screenshots showing your readings, your email address or other personal details.
+        If you need to share something private, say so below and we'll arrange a private way to continue.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is this about?
+      options:
+        - Something isn't working
+        - A question
+        - An idea or request
+        - Privacy or account
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What happened, and what did you expect? Steps to reproduce help a lot.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown in Halcyon under Me → About → Version.
+      placeholder: "0.2.0 (2)"
+  - type: input
+    id: device
+    attributes:
+      label: Device and iOS version
+      placeholder: "iPhone 16, iOS 26.1"
