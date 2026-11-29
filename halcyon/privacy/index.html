@@ -22,7 +22,7 @@
   <main>
     <div class="wrap">
       <h1>Privacy Policy</h1>
-      <p class="meta">Effective 27 November 2026</p>
+      <p class="meta">Effective 29 November 2026</p>
 
       <div class="note">
         <p><strong>The short version.</strong> Halcyon works out your scores on your iPhone, and your health data stays there by default. A cloud account is optional. If you use one, synced records are encrypted on your phone first, so the server can't read them. The AI coach is off until you agree to it, and then it sends only the specific numbers needed to answer you. No ads, no tracking, no selling of data.</p>
@@ -69,7 +69,7 @@
         <li><strong>Subscription status</strong>, so paid features work.</li>
         <li><strong>Device push tokens</strong>, to send notifications you've turned on.</li>
       </ul>
-      <p>The cloud service runs on Amazon Web Services (AWS) in the United States. If you live elsewhere, your account data is transferred to and stored in the United States.</p>
+      <p>The cloud service runs on Amazon Web Services (AWS) in the United States. Its database is hosted by Neon, also on AWS in the United States. If you live elsewhere, your account data is transferred to and stored in the United States.</p>
 
       <h2 id="ai">5. The AI coach and AI features</h2>
       <p>AI features are off until you agree to them on a consent screen that names the AI provider. Today that provider is <strong>OpenAI</strong>. You can turn them off at any time in the app under Me → Privacy → AI features. When they're off, your iPhone sends nothing to the AI provider, and briefs, weekly reports and Trends suggestions are written on the device instead. When they're on:</p>
@@ -100,7 +100,8 @@
         <table>
           <thead><tr><th>Provider</th><th>Purpose</th><th>Data</th></tr></thead>
           <tbody>
-            <tr><td>Amazon Web Services</td><td>Hosting the cloud service and sign-in</td><td>Account data described in section 4</td></tr>
+            <tr><td>Amazon Web Services</td><td>Hosting the cloud service, sign-in and encryption keys</td><td>Account data described in section 4</td></tr>
+            <tr><td>Neon</td><td>Hosting the cloud database</td><td>Account data described in section 4, stored encrypted; it can't read your health data</td></tr>
             <tr><td>OpenAI</td><td>AI features, only after you agree</td><td>As described in section 5</td></tr>
             <tr><td>Apple</td><td>Purchases, push notifications, TestFlight</td><td>As needed for those services</td></tr>
             <tr><td>Open Food Facts</td><td>Barcode lookup</td><td>Barcode numbers only</td></tr>
@@ -114,7 +115,7 @@
       <ul>
         <li><strong>On your iPhone:</strong> until you delete the app. When you delete your account, you can also choose to erase the data on your iPhone.</li>
         <li><strong>Cloud account data:</strong> until you delete your account. Encrypted records are destroyed along with their keys.</li>
-        <li><strong>Backups:</strong> encrypted database backups expire on their own within 35 days.</li>
+        <li><strong>Backups:</strong> our database provider keeps a short restore history, which expires on its own within 7 days.</li>
         <li><strong>Connected-service deliveries:</strong> deleted once your iPhone has downloaded them.</li>
       </ul>
 
